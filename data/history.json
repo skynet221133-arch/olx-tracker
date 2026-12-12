@@ -44,7 +44,8 @@
    "price_changes": 0,
    "title_changes": 0,
    "refresh_count": 2,
-   "active": true
+   "active": false,
+   "ended": "2026-12-12T13:29:50+00:00"
   },
   "1088472606": {
    "id": "1088472606",
@@ -52,7 +53,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-mercedes-benz-cla-180amg-CID5-ID1bF7rM.html",
    "location": "Andrychów",
    "first_seen": "2026-11-17T11:34:05+00:00",
-   "last_seen": "2026-12-12T09:35:18+00:00",
+   "last_seen": "2026-12-12T13:29:50+00:00",
    "created": "2026-07-30T23:05:37+02:00",
    "refreshed": "2026-12-07T12:42:57+01:00",
    "price": 69000.0,
@@ -78,7 +79,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-amg-line-salon-polska-zadbany-CID5-ID1cqb5G.html",
    "location": "Kraków",
    "first_seen": "2026-11-17T11:34:05+00:00",
-   "last_seen": "2026-12-12T09:35:18+00:00",
+   "last_seen": "2026-12-12T13:29:50+00:00",
    "created": "2026-09-21T12:04:03+02:00",
    "refreshed": "2026-12-06T11:33:00+01:00",
    "price": 79800.0,
@@ -123,7 +124,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-mercedes-cla200-panorama-elektryczna-klapa-bdb-stan-CID5-ID1dl44X.html",
    "location": "Radzionków",
    "first_seen": "2026-11-18T21:02:31+00:00",
-   "last_seen": "2026-12-12T09:35:18+00:00",
+   "last_seen": "2026-12-12T13:29:50+00:00",
    "created": "2026-11-18T20:42:49+01:00",
    "refreshed": "2026-12-08T19:41:00+01:00",
    "price": 51900.0,
@@ -145,7 +146,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-cla-180-1-6benzyna-panorama-dach-pakiet-nigt-CID5-ID1dnEOu.html",
    "location": "Myszków",
    "first_seen": "2026-11-21T16:55:35+00:00",
-   "last_seen": "2026-12-12T09:35:18+00:00",
+   "last_seen": "2026-12-12T13:29:50+00:00",
    "created": "2026-11-21T14:43:57+01:00",
    "refreshed": "2026-12-05T14:46:47+01:00",
    "price": 55800.0,
@@ -175,7 +176,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-shooting-brake-180-business-solution-amg-CID5-ID1dz2Ub.html",
    "location": "Tarnowskie Góry",
    "first_seen": "2026-12-03T18:08:59+00:00",
-   "last_seen": "2026-12-12T09:35:18+00:00",
+   "last_seen": "2026-12-12T13:29:50+00:00",
    "created": "2026-12-03T17:07:37+01:00",
    "refreshed": "2026-12-09T17:04:00+01:00",
    "price": 65700.0,
@@ -197,7 +198,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-mercedes-cla200-CID5-ID1dCJAz.html",
    "location": "Zabrze",
    "first_seen": "2026-12-08T01:28:43+00:00",
-   "last_seen": "2026-12-12T09:35:18+00:00",
+   "last_seen": "2026-12-12T13:29:50+00:00",
    "created": "2026-12-07T22:27:38+01:00",
    "refreshed": "2026-12-07T22:27:38+01:00",
    "price": 66000.0,
@@ -306,5 +307,5 @@
    "ended": "2026-12-08T05:17:10+00:00"
   }
  },
- "last_check": "2026-12-12T09:35:18+00:00"
+ "last_check": "2026-12-12T13:29:50+00:00"
 }
