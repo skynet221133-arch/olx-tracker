@@ -53,7 +53,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-mercedes-benz-cla-180amg-CID5-ID1bF7rM.html",
    "location": "Andrychów",
    "first_seen": "2026-11-17T11:34:05+00:00",
-   "last_seen": "2026-12-21T05:38:48+00:00",
+   "last_seen": "2026-12-21T17:55:12+00:00",
    "created": "2026-07-30T23:05:37+02:00",
    "refreshed": "2026-12-07T12:42:57+01:00",
    "price": 69000.0,
@@ -170,7 +170,8 @@
    "price_changes": 2,
    "title_changes": 0,
    "refresh_count": 5,
-   "active": true
+   "active": false,
+   "ended": "2026-12-21T17:55:12+00:00"
   },
   "1116577851": {
    "id": "1116577851",
@@ -178,9 +179,9 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-shooting-brake-180-business-solution-amg-CID5-ID1dz2Ub.html",
    "location": "Tarnowskie Góry",
    "first_seen": "2026-12-03T18:08:59+00:00",
-   "last_seen": "2026-12-21T05:38:48+00:00",
+   "last_seen": "2026-12-21T17:55:12+00:00",
    "created": "2026-12-03T17:07:37+01:00",
-   "refreshed": "2026-12-15T17:04:00+01:00",
+   "refreshed": "2026-12-21T17:04:00+01:00",
    "price": 65700.0,
    "price_history": [
     [
@@ -191,7 +192,7 @@
    "drops": 0,
    "price_changes": 0,
    "title_changes": 0,
-   "refresh_count": 2,
+   "refresh_count": 3,
    "active": true
   },
   "1117456911": {
@@ -200,7 +201,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-mercedes-cla200-CID5-ID1dCJAz.html",
    "location": "Zabrze",
    "first_seen": "2026-12-08T01:28:43+00:00",
-   "last_seen": "2026-12-21T05:38:48+00:00",
+   "last_seen": "2026-12-21T17:55:12+00:00",
    "created": "2026-12-07T22:27:38+01:00",
    "refreshed": "2026-12-17T21:26:00+01:00",
    "price": 66000.0,
@@ -314,7 +315,7 @@
    "url": "https://www.olx.pl/d/oferta/mercedes-benz-cla-syndyk-sprzeda-mercedes-benz-cla-200-CID5-ID1dMaax.html",
    "location": "Kraków",
    "first_seen": "2026-12-18T15:00:19+00:00",
-   "last_seen": "2026-12-21T05:38:48+00:00",
+   "last_seen": "2026-12-21T17:55:12+00:00",
    "created": "2026-12-18T12:39:50+01:00",
    "refreshed": "2026-12-18T12:39:50+01:00",
    "price": 25800.0,
@@ -331,5 +332,5 @@
    "active": true
   }
  },
- "last_check": "2026-12-21T05:38:48+00:00"
+ "last_check": "2026-12-21T17:55:12+00:00"
 }
